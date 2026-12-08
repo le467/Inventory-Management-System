@@ -1,0 +1,26 @@
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Visual Studio Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Database backups and exports
+*.sql
+*.sql.zip
+
+# Dependencies
+vendor/
+node_modules/
