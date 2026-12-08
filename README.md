@@ -42,7 +42,7 @@ The database contains five tables:
 | `categories` | Stores product categories. |
 | `suppliers` | Stores supplier information. |
 | `stock_transactions` | Records stock IN and OUT transactions. |
-| `users` | Stores user account information. |
+
 
 ### Database Relationships
 
